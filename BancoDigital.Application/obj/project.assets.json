@@ -1,0 +1,94 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "BancoDigital.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/BancoDigital.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BancoDigital.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BancoDigital.Domain/1.0.0": {
+      "type": "project",
+      "path": "../BancoDigital.Domain/BancoDigital.Domain.csproj",
+      "msbuildProject": "../BancoDigital.Domain/BancoDigital.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "BancoDigital.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\aapet\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "c:\\Users\\aapet\\BancoDigital\\BancoDigital.Application\\BancoDigital.Application.csproj",
+      "projectName": "BancoDigital.Application",
+      "projectPath": "c:\\Users\\aapet\\BancoDigital\\BancoDigital.Application\\BancoDigital.Application.csproj",
+      "packagesPath": "C:\\Users\\aapet\\.nuget\\packages\\",
+      "outputPath": "c:\\Users\\aapet\\BancoDigital\\BancoDigital.Application\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\aapet\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "c:\\Users\\aapet\\BancoDigital\\BancoDigital.Domain\\BancoDigital.Domain.csproj": {
+              "projectPath": "c:\\Users\\aapet\\BancoDigital\\BancoDigital.Domain\\BancoDigital.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.417/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

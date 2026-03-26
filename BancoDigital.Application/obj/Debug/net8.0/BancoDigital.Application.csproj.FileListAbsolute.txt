@@ -1,0 +1,15 @@
+C:\Users\aapet\BancoDigital\BancoDigital.Application\bin\Debug\net8.0\BancoDigital.Application.deps.json
+C:\Users\aapet\BancoDigital\BancoDigital.Application\bin\Debug\net8.0\BancoDigital.Application.dll
+C:\Users\aapet\BancoDigital\BancoDigital.Application\bin\Debug\net8.0\BancoDigital.Application.pdb
+C:\Users\aapet\BancoDigital\BancoDigital.Application\bin\Debug\net8.0\BancoDigital.Domain.dll
+C:\Users\aapet\BancoDigital\BancoDigital.Application\bin\Debug\net8.0\BancoDigital.Domain.pdb
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDigital.Application.csproj.AssemblyReference.cache
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDigital.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDigital.Application.AssemblyInfoInputs.cache
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDigital.Application.AssemblyInfo.cs
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDigital.Application.csproj.CoreCompileInputs.cache
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDig.845AE059.Up2Date
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDigital.Application.dll
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\refint\BancoDigital.Application.dll
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\BancoDigital.Application.pdb
+C:\Users\aapet\BancoDigital\BancoDigital.Application\obj\Debug\net8.0\ref\BancoDigital.Application.dll

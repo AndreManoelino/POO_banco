@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BancoDigital.Application/1.0.0": {
+        "dependencies": {
+          "BancoDigital.Domain": "1.0.0"
+        },
+        "runtime": {
+          "BancoDigital.Application.dll": {}
+        }
+      },
+      "BancoDigital.Domain/1.0.0": {
+        "runtime": {
+          "BancoDigital.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BancoDigital.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BancoDigital.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

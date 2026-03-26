@@ -1,0 +1,11 @@
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\bin\Debug\net8.0\BancoDigital.Domain.deps.json
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\bin\Debug\net8.0\BancoDigital.Domain.dll
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\bin\Debug\net8.0\BancoDigital.Domain.pdb
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\BancoDigital.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\BancoDigital.Domain.AssemblyInfoInputs.cache
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\BancoDigital.Domain.AssemblyInfo.cs
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\BancoDigital.Domain.csproj.CoreCompileInputs.cache
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\BancoDigital.Domain.dll
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\refint\BancoDigital.Domain.dll
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\BancoDigital.Domain.pdb
+C:\Users\aapet\BancoDigital\BancoDigital.Domain\obj\Debug\net8.0\ref\BancoDigital.Domain.dll
